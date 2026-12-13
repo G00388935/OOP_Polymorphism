@@ -10,8 +10,6 @@ Mouse|Base price:60.0|Warranty Months:12
 Final price: 57.00
 Total: 266.50
 
-
-
 The reference type controls which methods can be accessed, while the object type determines which overridden methods run.
 
 getAuthor() fails because it only exists in Book, not Product.
